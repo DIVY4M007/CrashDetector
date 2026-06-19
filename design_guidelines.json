@@ -1,0 +1,76 @@
+{
+  "theme": "dark",
+  "archetype": "Performance Pro + Luxury",
+  "domain": "Vehicle Emergency & Tracking",
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-bold",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-semibold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-medium",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm tracking-wide",
+      "overline": "text-xs uppercase tracking-[0.2em] font-bold"
+    }
+  },
+  "colors": {
+    "background": "#0A0A0A",
+    "surface": "#121212",
+    "surface_glass": "rgba(28, 28, 30, 0.7)",
+    "primary": "#007AFF",
+    "danger": "#FF3B30",
+    "warning": "#FF9500",
+    "success": "#34C759",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "border": "rgba(255, 255, 255, 0.1)"
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing, Mobile-First App Layout, Card-based navigation with Glassmorphism",
+    "dashboard_grid": "grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6",
+    "card_padding": "p-6 md:p-8",
+    "border_radius": "rounded-3xl"
+  },
+  "surfaces": {
+    "cards": "bg-[#121212] border border-white/5 rounded-3xl shadow-lg",
+    "glass_panels": "backdrop-blur-xl bg-black/40 border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.4)] rounded-3xl",
+    "buttons": "rounded-full font-semibold transition-colors"
+  },
+  "components": {
+    "sos_button": "massive circular button, bg-[#FF3B30] text-white shadow-[0_0_40px_rgba(255,59,48,0.5)] active:scale-95 transition-transform",
+    "map_view": "Dark mode map background, overlaying glassmorphic cards for context (location, car model)",
+    "navigation_bar": "Bottom tab bar on mobile (glassmorphism), Sidebar on desktop with Apple-like blur",
+    "data_visualization": "Use simple, bold circular progress rings and Recharts for speed/health metrics."
+  },
+  "motion": {
+    "transitions": "transition-all duration-300 ease-in-out",
+    "hover_states": "hover:-translate-y-1 hover:shadow-xl hover:border-white/20",
+    "active_states": "active:scale-95"
+  },
+  "assets": {
+    "icons": "lucide-react",
+    "images": {
+      "dashboard_background": "https://images.pexels.com/photos/18031874/pexels-photo-18031874.jpeg",
+      "urban_night_drive": "https://images.pexels.com/photos/67088/pexels-photo-67088.jpeg",
+      "crash_report_cover": "https://images.pexels.com/photos/35784044/pexels-photo-35784044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "map_satellite_dark": "https://images.pexels.com/photos/30596209/pexels-photo-30596209.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets 4.5:1 ratio over dark backgrounds",
+    "focus": "focus:ring-2 focus:ring-[#007AFF] focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]",
+    "test_ids": "All interactive elements MUST have data-testid attributes"
+  },
+  "instructions_to_main_agent": [
+    "Build a mobile-first responsive web app heavily leaning on Apple/Tesla design language.",
+    "Use deep blacks and dark grays (#0A0A0A, #121212) for backgrounds.",
+    "Implement glassmorphism (`backdrop-blur-xl bg-white/5 border border-white/10`) for overlays like the SOS trigger, bottom nav, and modals.",
+    "SOS Flow: Context-first. Show GPS location clearly above a bold swipe/tap to call 911 button. Use #FF3B30 for emergency actions.",
+    "Use Shadcn UI components but customize them with dark mode, rounded-3xl corners, and custom padding.",
+    "Ensure the application renders in Dark Mode by default.",
+    "Use Outfit for headings and Manrope for body copy, avoiding Inter/Roboto.",
+    "Apply `data-testid` to all interactive elements for robust automated testing."
+  ]
+}
